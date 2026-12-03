@@ -5,7 +5,7 @@ documentation, and review evidence are committed.
 
 ## 1. Engineering foundation
 
-- [ ] Finalize the MIT licence text and project ownership information.
+- [x] Finalize the MIT licence text and project ownership information.
 - [ ] Replace placeholder README content with product scope, setup, architecture, and operations.
 - [ ] Configure Ruff formatting and linting in `pyproject.toml`.
 - [ ] Configure Mypy with an enforceable typed-code policy.
